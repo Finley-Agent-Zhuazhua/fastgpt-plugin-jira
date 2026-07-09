@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Jira FastGPT plugin">
+  <rect width="128" height="128" rx="28" fill="#0C66E4"/>
+  <path d="M34 28h40c0 11 9 20 20 20v40c-11 0-20 9-20 20H34c0-11-9-20-20-20V48c11 0 20-9 20-20z" fill="#fff" opacity="0.18"/>
+  <path d="M44 38h25c11 0 20 9 20 20v8H69v-8H44V38zm40 52H59c-11 0-20-9-20-20v-8h20v8h25v20z" fill="#fff"/>
+</svg>
